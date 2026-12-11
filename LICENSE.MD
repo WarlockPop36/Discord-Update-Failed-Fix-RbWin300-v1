@@ -6,18 +6,17 @@ Discord Update Failed Fix — Windows setup and configuration · Premium workspa
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Discord Update Failed Fix RbWin300 v1** for Windows.
+> **This is the download page.** Use the link below to get **Discord Update Failed Fix RbWin300 v1** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[uozjlvbfcdc.moltora.com](https://uozjlvbfcdc.moltora.com/)** |
-| **Full URL** | `https://uozjlvbfcdc.moltora.com/` |
+| **Direct link** | **[Install](https://htgpucyqkbt.bektronix.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[uozjlvbfcdc.moltora.com](https://uozjlvbfcdc.moltora.com/)** in your browser
+1. Open **[Download](https://htgpucyqkbt.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Discord Update Failed Fix — Windows setup and configuration · Premium workspa
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **uozjlvbfcdc.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
